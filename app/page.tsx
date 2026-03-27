@@ -74,7 +74,7 @@ export default function Home() {
         <div style={cardStyle}>
 
           <img
-            src="/logo.jpg"
+            src="/logo.jpeg"
             style={{
               width: "30%",
               maxWidth: "120px"
