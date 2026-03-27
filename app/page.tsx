@@ -74,7 +74,7 @@ export default function Home() {
         <div style={cardStyle}>
 
           <img
-            src="/mtsn2.png"
+            src="/logo.jpg"
             style={{
               width: "30%",
               maxWidth: "120px"
